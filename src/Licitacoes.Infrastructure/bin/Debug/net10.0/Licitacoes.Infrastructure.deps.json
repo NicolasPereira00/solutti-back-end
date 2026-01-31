@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Licitacoes.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Licitacoes.Application": "1.0.0",
+          "Licitacoes.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Licitacoes.Infrastructure.dll": {}
+        }
+      },
+      "Licitacoes.Application/1.0.0": {
+        "dependencies": {
+          "Licitacoes.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Licitacoes.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Licitacoes.Domain/1.0.0": {
+        "runtime": {
+          "Licitacoes.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Licitacoes.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Licitacoes.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Licitacoes.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

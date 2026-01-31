@@ -1,0 +1,15 @@
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\bin\Debug\net10.0\Licitacoes.Application.deps.json
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\bin\Debug\net10.0\Licitacoes.Application.dll
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\bin\Debug\net10.0\Licitacoes.Application.pdb
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\bin\Debug\net10.0\Licitacoes.Domain.dll
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\bin\Debug\net10.0\Licitacoes.Domain.pdb
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\obj\Debug\net10.0\Licitacoes.Application.csproj.AssemblyReference.cache
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\obj\Debug\net10.0\Licitacoes.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\obj\Debug\net10.0\Licitacoes.Application.AssemblyInfoInputs.cache
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\obj\Debug\net10.0\Licitacoes.Application.AssemblyInfo.cs
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\obj\Debug\net10.0\Licitacoes.Application.csproj.CoreCompileInputs.cache
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\obj\Debug\net10.0\Licitaco.9B39CE6B.Up2Date
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\obj\Debug\net10.0\Licitacoes.Application.dll
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\obj\Debug\net10.0\refint\Licitacoes.Application.dll
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\obj\Debug\net10.0\Licitacoes.Application.pdb
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Application\obj\Debug\net10.0\ref\Licitacoes.Application.dll

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Licitacoes.Api/Licitacoes.Api.csproj" />
+    <Project Path="src/Licitacoes.Application/Licitacoes.Application.csproj" />
+    <Project Path="src/Licitacoes.Domain/Licitacoes.Domain.csproj" />
+    <Project Path="src/Licitacoes.Infrastructure/Licitacoes.Infrastructure.csproj" />
+  </Folder>
+</Solution>

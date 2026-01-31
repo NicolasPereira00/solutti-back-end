@@ -1,0 +1,17 @@
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\bin\Debug\net10.0\Licitacoes.Infrastructure.deps.json
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\bin\Debug\net10.0\Licitacoes.Infrastructure.dll
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\bin\Debug\net10.0\Licitacoes.Infrastructure.pdb
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\bin\Debug\net10.0\Licitacoes.Application.dll
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\bin\Debug\net10.0\Licitacoes.Domain.dll
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\bin\Debug\net10.0\Licitacoes.Application.pdb
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\bin\Debug\net10.0\Licitacoes.Domain.pdb
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\obj\Debug\net10.0\Licitacoes.Infrastructure.csproj.AssemblyReference.cache
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\obj\Debug\net10.0\Licitacoes.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\obj\Debug\net10.0\Licitacoes.Infrastructure.AssemblyInfoInputs.cache
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\obj\Debug\net10.0\Licitacoes.Infrastructure.AssemblyInfo.cs
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\obj\Debug\net10.0\Licitacoes.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\obj\Debug\net10.0\Licitaco.76A6CC72.Up2Date
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\obj\Debug\net10.0\Licitacoes.Infrastructure.dll
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\obj\Debug\net10.0\refint\Licitacoes.Infrastructure.dll
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\obj\Debug\net10.0\Licitacoes.Infrastructure.pdb
+C:\Solutti\Solutti-back\licitacoes-saas\src\Licitacoes.Infrastructure\obj\Debug\net10.0\ref\Licitacoes.Infrastructure.dll
